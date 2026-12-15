@@ -1,0 +1,22 @@
+{
+  "name": "@cogni-test-org/starter-dao-webapp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@9.15.9",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --test app/tests/*.test.mjs",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "@cogni-test-org/extension-kit": "https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.1.0/cogni-test-org-extension-kit-0.1.0.tgz",
+    "@cogni-test-org/node-app": "https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.1.0/cogni-test-org-node-app-0.1.0.tgz",
+    "@cogni-test-org/node-host": "https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.1.0/cogni-test-org-node-host-0.1.0.tgz"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.3"
+  }
+}

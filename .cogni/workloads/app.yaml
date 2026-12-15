@@ -1,0 +1,13 @@
+apiVersion: score.dev/v1b1
+metadata:
+  name: app
+containers:
+  app:
+    image: .
+resources:
+  web:
+    type: route
+    params:
+      host: starter-dao-webapp.cogni-testing.org
+      path: /
+      port: 80
