@@ -4,10 +4,14 @@ metadata:
 containers:
   app:
     image: .
+    readinessProbe:
+      httpGet:
+        path: /readyz
+        port: 3200
 resources:
   web:
     type: route
     params:
-      host: starter-dao-webapp.cogni-testing.org
+      host: proto-dao-alpha.cogni-testing.org
       path: /
       port: 80

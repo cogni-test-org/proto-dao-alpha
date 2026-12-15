@@ -1,6 +1,8 @@
 schema_version: "0.2.0"
-node_id: "00000000-0000-4000-8000-000000000101"
+node_id: "41d5e198-3cdf-4378-bef4-f2fc5ab9b569"
 template_id: "dao-webapp-default"
+template_repo: "cogni-test-org/starter-dao-webapp"
+template_commit_sha: "12247ae68fa9f4b279dd7196dbab3bb7f27ab827"
 intent:
-  name: starter-dao-webapp
-  hook: "Default DAO webapp starter"
+  name: proto-dao-alpha
+  hook: "Sovereign node spawned from dao-webapp-default"
