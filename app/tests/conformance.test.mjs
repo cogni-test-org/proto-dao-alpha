@@ -5,10 +5,16 @@ import { renderAppShellHtml } from "@cogni-test-org/node-app";
 import { buildHost } from "../../dist/host.js";
 import { nodeConfig } from "../../dist/node-config.js";
 
-test("starter webapp passes platform conformance and renders compiled shell", async () => {
+test("proto-dao-alpha passes platform conformance with bespoke plugin and route", async () => {
   const host = buildHost();
   const res = await runPlatformConformance(host);
   assert.equal(res.ok, true);
+  assert.equal(host.tools.has("proto-dao-alpha__quote"), true);
+  const route = host.routes.get("GET /api/v1/proto-dao-alpha/quote");
+  assert.ok(route);
+  const out = await route.handler(host);
+  assert.equal(out.status, 200);
   const html = renderAppShellHtml(nodeConfig, host);
-  assert.match(html, /core__health/);
+  assert.match(html, /Proto Alpha DAO/);
+  assert.match(html, /proto-dao-alpha__quote/);
 });
