@@ -9,14 +9,14 @@ importers:
   .:
     dependencies:
       '@cogni-test-org/extension-kit':
-        specifier: https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.1.0/cogni-test-org-extension-kit-0.1.0.tgz
-        version: https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.1.0/cogni-test-org-extension-kit-0.1.0.tgz
+        specifier: https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.2.0/cogni-test-org-extension-kit-0.2.0.tgz
+        version: https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.2.0/cogni-test-org-extension-kit-0.2.0.tgz
       '@cogni-test-org/node-app':
-        specifier: https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.1.0/cogni-test-org-node-app-0.1.0.tgz
-        version: https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.1.0/cogni-test-org-node-app-0.1.0.tgz(@cogni-test-org/extension-kit@https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.1.0/cogni-test-org-extension-kit-0.1.0.tgz)(@cogni-test-org/node-host@https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.1.0/cogni-test-org-node-host-0.1.0.tgz)
+        specifier: https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.2.0/cogni-test-org-node-app-0.2.0.tgz
+        version: https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.2.0/cogni-test-org-node-app-0.2.0.tgz(@cogni-test-org/extension-kit@https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.2.0/cogni-test-org-extension-kit-0.2.0.tgz)(@cogni-test-org/node-host@https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.2.0/cogni-test-org-node-host-0.2.0.tgz)
       '@cogni-test-org/node-host':
-        specifier: https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.1.0/cogni-test-org-node-host-0.1.0.tgz
-        version: https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.1.0/cogni-test-org-node-host-0.1.0.tgz
+        specifier: https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.2.0/cogni-test-org-node-host-0.2.0.tgz
+        version: https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.2.0/cogni-test-org-node-host-0.2.0.tgz
     devDependencies:
       '@types/node':
         specifier: ^22.10.0
@@ -27,20 +27,20 @@ importers:
 
 packages:
 
-  '@cogni-test-org/extension-kit@https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.1.0/cogni-test-org-extension-kit-0.1.0.tgz':
-    resolution: {tarball: https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.1.0/cogni-test-org-extension-kit-0.1.0.tgz}
-    version: 0.1.0
+  '@cogni-test-org/extension-kit@https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.2.0/cogni-test-org-extension-kit-0.2.0.tgz':
+    resolution: {tarball: https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.2.0/cogni-test-org-extension-kit-0.2.0.tgz}
+    version: 0.2.0
 
-  '@cogni-test-org/node-app@https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.1.0/cogni-test-org-node-app-0.1.0.tgz':
-    resolution: {tarball: https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.1.0/cogni-test-org-node-app-0.1.0.tgz}
-    version: 0.1.0
+  '@cogni-test-org/node-app@https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.2.0/cogni-test-org-node-app-0.2.0.tgz':
+    resolution: {tarball: https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.2.0/cogni-test-org-node-app-0.2.0.tgz}
+    version: 0.2.0
     peerDependencies:
-      '@cogni-test-org/extension-kit': 0.1.0
-      '@cogni-test-org/node-host': 0.1.0
+      '@cogni-test-org/extension-kit': 0.2.0
+      '@cogni-test-org/node-host': 0.2.0
 
-  '@cogni-test-org/node-host@https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.1.0/cogni-test-org-node-host-0.1.0.tgz':
-    resolution: {tarball: https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.1.0/cogni-test-org-node-host-0.1.0.tgz}
-    version: 0.1.0
+  '@cogni-test-org/node-host@https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.2.0/cogni-test-org-node-host-0.2.0.tgz':
+    resolution: {tarball: https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.2.0/cogni-test-org-node-host-0.2.0.tgz}
+    version: 0.2.0
 
   '@types/node@22.20.8':
     resolution: {integrity: sha512-HIbu2jGjtyPQptTmB/D/rtGXwdz5ZRxQ9AkMJCT/t7jNNg/+91X+pOBGV9/PC1Qt78QXrnptUfkssoDQyWgsAA==}
@@ -55,16 +55,16 @@ packages:
 
 snapshots:
 
-  '@cogni-test-org/extension-kit@https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.1.0/cogni-test-org-extension-kit-0.1.0.tgz': {}
+  '@cogni-test-org/extension-kit@https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.2.0/cogni-test-org-extension-kit-0.2.0.tgz': {}
 
-  '@cogni-test-org/node-app@https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.1.0/cogni-test-org-node-app-0.1.0.tgz(@cogni-test-org/extension-kit@https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.1.0/cogni-test-org-extension-kit-0.1.0.tgz)(@cogni-test-org/node-host@https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.1.0/cogni-test-org-node-host-0.1.0.tgz)':
+  '@cogni-test-org/node-app@https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.2.0/cogni-test-org-node-app-0.2.0.tgz(@cogni-test-org/extension-kit@https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.2.0/cogni-test-org-extension-kit-0.2.0.tgz)(@cogni-test-org/node-host@https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.2.0/cogni-test-org-node-host-0.2.0.tgz)':
     dependencies:
-      '@cogni-test-org/extension-kit': https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.1.0/cogni-test-org-extension-kit-0.1.0.tgz
-      '@cogni-test-org/node-host': https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.1.0/cogni-test-org-node-host-0.1.0.tgz
+      '@cogni-test-org/extension-kit': https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.2.0/cogni-test-org-extension-kit-0.2.0.tgz
+      '@cogni-test-org/node-host': https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.2.0/cogni-test-org-node-host-0.2.0.tgz
 
-  '@cogni-test-org/node-host@https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.1.0/cogni-test-org-node-host-0.1.0.tgz':
+  '@cogni-test-org/node-host@https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.2.0/cogni-test-org-node-host-0.2.0.tgz':
     dependencies:
-      '@cogni-test-org/extension-kit': https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.1.0/cogni-test-org-extension-kit-0.1.0.tgz
+      '@cogni-test-org/extension-kit': https://github.com/cogni-test-org/cogni-platform/releases/download/train-v0.2.0/cogni-test-org-extension-kit-0.2.0.tgz
 
   '@types/node@22.20.8':
     dependencies:
